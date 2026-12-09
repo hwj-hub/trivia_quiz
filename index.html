@@ -351,6 +351,7 @@ footer a{color:inherit}
 .cats{display:flex;flex-direction:column;gap:7px;margin-top:14px}
 .cats:empty{display:none}
 .cr{display:grid;grid-template-columns:86px minmax(0,1fr) 44px;align-items:center;gap:8px;font-size:13px;font-weight:800}
+.cr>span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}   /* 「🚩 나라·수도」가 두 줄로 갈리지 않게 */
 .cr .b{height:10px;border-radius:999px;background:var(--card2);border:1px solid var(--line);overflow:hidden}
 .cr .b i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2))}
 .cr em{font-style:normal;color:var(--muted);text-align:right}
@@ -400,7 +401,7 @@ footer a{color:inherit}
   .opts button{font-size:15.5px;min-height:54px}
   .score .sc b{font-size:44px}
   .score .gr b{font-size:18px}
-  .cr{grid-template-columns:74px minmax(0,1fr) 40px;font-size:12.5px}
+  .cr{grid-template-columns:86px minmax(0,1fr) 40px;font-size:12.5px}   /* 74px 은 「🚩 나라·수도」(75px)가 넘쳐 줄바꿈 */
   .shrow .btn{flex:1 1 100%}
 }
 
